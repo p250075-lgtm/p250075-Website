@@ -1,0 +1,47 @@
+/* style.css */
+
+/* Change the background color of the page */
+body {
+    background-color: lab(79.82% -54.6 69.48 / 0.407); 
+    font-family: 'Verdana', sans-serif; 
+    padding: 20px; 
+    margin: 0; 
+}
+
+/* Change the colour and font of headings */
+h1, h2, h3 {
+    color: #333366; 
+    font-family: 'Arial', sans-serif;
+    border-bottom: 2px solid #333366; 
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+/* Add some padding or margins (Spacing) */
+p, ul, ol {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Style your button */
+#myButton {
+    padding: 10px 20px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s; 
+}
+
+/* Style your link with hover effects */
+a:link, a:visited {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffc107; 
+    text-decoration: underline;
+}
